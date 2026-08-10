@@ -1,27 +1,198 @@
- # 💫 About Me:
-Hi, I'm Abdul Bashiru Mohammed 👋<br><br>I'm a Digital and IT student based in the UK with a strong interest in technology, problem solving, and building practical solutions that make everyday tasks easier.<br><br>My journey into tech started with a curiosity about how computers work, which quickly grew into hands-on experience building and upgrading PCs, exploring networking, learning web development, and experimenting with cloud and virtualization technologies.<br><br>I enjoy creating websites and applications using HTML, CSS, JavaScript, and Flask. Along the way, I've worked on personal projects that have helped me develop my programming skills and gain a better understanding of how software is designed, built, and deployed.<br><br>Outside of coding, I enjoy building PCs, troubleshooting hardware issues, optimizing systems, and learning about emerging technologies. I like understanding not only how software works but also the hardware that powers it.<br><br>What I'm currently focused on<br><br>• Expanding my skills in web development and Python<br><br>• Learning more about cloud computing and cybersecurity<br><br>• Building projects that solve real-world problems<br><br>• Gaining industry experience through placements and opportunities<br><br>Technical Skills<br><br>Programming & Development<br><br>HTML • CSS • JavaScript • Python • Flask<br><br>IT & Infrastructure<br><br>Windows • Linux • Networking Fundamentals • Virtualization • Technical Support • Hardware Troubleshooting<br><br>Tools<br><br>Git • GitHub • VS Code<br><br>Connect With Me<br><br>🌐 Website: abdul-bashiru.com<br><br>💼 LinkedIn: linkedin.com/in/abdul-bashiru-mohammed-8292402b5<br><br>📂 GitHub: github.com/abdul-bashiru<br><br>Thanks for stopping by. Feel free to explore my repositories and follow my journey as I continue learning, building, and growing in tech.
+GitSkins
+Publish PR
+
+Create draft
+Profile
+Visuals
+Links
+GitHub Username
+Abdul-bashiru
+Quick start templates
+Premium
+Showcase
+The whole profile, one click
+
+Recruiter-ready
+Hiring-optimized, fast scan
+
+Open-source
+Maintainer credibility
+Premium
+Terminal
+The viral neofetch look
+Premium
+Cinematic
+Animated widgets, full motion
+Premium
+Wow profile
+3D wordmark + ASCII portrait
+Premium
+Space Shooter
+Your contributions become a game
+Current target
+Abdul-bashiru / README.md
+Recruiter-friendly proof and contact path
+
+AI scan sources
+Profile source
+Abdul-bashiru public GitHub profile
+Narrative target
+Get Hired
+Role inference
+Full-Stack Engineer
+Project proof
+Pinned repos, stars, languages, descriptions
+Add animated visuals in Advanced Studio
+Chess, Space Shooter, Snake Trail, Erased, 3D Wordmark, and ASCII Portrait are ready to add to your README.
+Open visual library
+README Preview
+Editing: Header
+Preview
+GitHub view
+Markdown
+# Abdul-bashiru
+
+> Recruiter-friendly proof and contact path.
+
+**Theme:** GitHub · **Style:** Detailed · **Agent:** Full-Stack Engineer
+
+## Header
+> Editing this section in the inspector.
+Hi, I'm **Abdul-bashiru**. This README is tuned for **get hired** with a GitHub visual system.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=Abdul-bashiru&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/hero?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru hero section" />
+  </picture>
+</p>
+## About Me
+Shapes the short profile story and positioning.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=Abdul-bashiru&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/about?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru about section" />
+  </picture>
+</p>
+## Skills
+Selected stack and skill badges will be generated from the GitHub profile and README strategy.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=Abdul-bashiru&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stack?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru stack section" />
+  </picture>
+</p>
+## GitHub Stats
+GitSkins stat widgets will use the **GitHub** theme.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=Abdul-bashiru&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stats?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru stats section" />
+  </picture>
+</p>
+## Projects
+Highlights repositories as proof of work.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=Abdul-bashiru&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/projects?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru projects section" />
+  </picture>
+</p>
+## Connect
+Website: Abdulbashiru.com · LinkedIn: in/abdul-bashiru-mohammed-8292402b5 · Email: abdulbashirumohammed4@gmail.com
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=Abdul-bashiru&theme=github-dark&website=Abdulbashiru.com&linkedin=in%2Fabdul-bashiru-mohammed-8292402b5&email=abdulbashirumohammed4%40gmail.com&mode=light" />
+    <img src="https://www.gitskins.com/api/section/social?username=Abdul-bashiru&theme=github-dark&website=Abdulbashiru.com&linkedin=in%2Fabdul-bashiru-mohammed-8292402b5&email=abdulbashirumohammed4%40gmail.com" alt="Abdul-bashiru social section" />
+  </picture>
+</p>
+
+<!-- Sections: Header, About Me, Skills, GitHub Stats, Projects, Connect -->
+Content
+Style
+Agent
+
+AI generation is a Pro feature.
+Free plans use the template generator. Upgrade for AI-written, refined READMEs.
+Career Agent
+Career mode
+
+Agent refinement
 
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Instagram.com/bash_techz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdul-bashiru-mohammed) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@Bash_techz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdulbashirumohammed4@gmail.com) 
+Full-Stack Engineer
+Use AI Enhancement
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Abdul-Bashiru&theme=ambient_gradient&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Abdul-Bashiru&theme=ambient_gradient&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abdul-Bashiru&theme=ambient_gradient&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+AI profile scan
+Reads public GitHub profile data, pinned projects, languages, stars, and repo descriptions before writing.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abdul-Bashiru&theme=ambient_gradient&no-frame=false&no-bg=true&margin-w=4)
+Scan evidence
+Profile source
+Abdul-bashiru public GitHub profile
+Narrative target
+Get Hired
+Role inference
+Full-Stack Engineer
+Project proof
+Pinned repos, stars, languages, descriptions
+Visual system
+GitHub with 6 visual cues
+This draft is built for @Abdul-bashiru, so it cannot be published to your profile.
+Use @yihobiv382
+README Sections
+1
+Header
+1 visual asset
+↑
+↓
+−
+2
+About Me
+1 visual asset
+↑
+↓
+−
+3
+Skills
+1 visual asset
+↑
+↓
+−
+4
+GitHub Stats
+1 visual asset
+↑
+↓
+−
+5
+Projects
+1 visual asset
+↑
+↓
+−
+6
+Connect
+1 visual asset
+↑
+↓
+−
++
+Streak
+Contribution streak widget
+↑
+↓
++
++
+Highlights
+1 visual asset
+↑
+↓
++
++
+Heatmap
+1 visual asset
+↑
+↓
++
+GitSkins - Beautiful GitHub README Widgets
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://komarev.com/ghpvc/?username=Abdul-Bashiru&icon=0&color=0)](https://visitcount.itsvg.in)
-
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Abdulbashirumohammed) 
-
-  
+Feedback
