@@ -1,198 +1,86 @@
-GitSkins
-Publish PR
+# abdul-bashiru
 
-Create draft
-Profile
-Visuals
-Links
-GitHub Username
-Abdul-bashiru
-Quick start templates
-Premium
-Showcase
-The whole profile, one click
+> Learning, building, and growing through technology.
 
-Recruiter-ready
-Hiring-optimized, fast scan
-
-Open-source
-Maintainer credibility
-Premium
-Terminal
-The viral neofetch look
-Premium
-Cinematic
-Animated widgets, full motion
-Premium
-Wow profile
-3D wordmark + ASCII portrait
-Premium
-Space Shooter
-Your contributions become a game
-Current target
-Abdul-bashiru / README.md
-Recruiter-friendly proof and contact path
-
-AI scan sources
-Profile source
-Abdul-bashiru public GitHub profile
-Narrative target
-Get Hired
-Role inference
-Full-Stack Engineer
-Project proof
-Pinned repos, stars, languages, descriptions
-Add animated visuals in Advanced Studio
-Chess, Space Shooter, Snake Trail, Erased, 3D Wordmark, and ASCII Portrait are ready to add to your README.
-Open visual library
-README Preview
-Editing: Header
-Preview
-GitHub view
-Markdown
-# Abdul-bashiru
-
-> Recruiter-friendly proof and contact path.
-
-**Theme:** GitHub · **Style:** Detailed · **Agent:** Full-Stack Engineer
+**Theme:** GitHub · **Style:** Minimal · **Agent:** Junior Full-Stack Developer
 
 ## Header
-> Editing this section in the inspector.
-Hi, I'm **Abdul-bashiru**. This README is tuned for **get hired** with a GitHub visual system.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=Abdul-bashiru&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru hero section" />
-  </picture>
-</p>
-## About Me
-Shapes the short profile story and positioning.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=Abdul-bashiru&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/about?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru about section" />
-  </picture>
-</p>
-## Skills
-Selected stack and skill badges will be generated from the GitHub profile and README strategy.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=Abdul-bashiru&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stack?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru stack section" />
-  </picture>
-</p>
-## GitHub Stats
-GitSkins stat widgets will use the **GitHub** theme.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=Abdul-bashiru&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru stats section" />
-  </picture>
-</p>
-## Projects
-Highlights repositories as proof of work.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=Abdul-bashiru&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/projects?username=Abdul-bashiru&theme=github-dark" alt="Abdul-bashiru projects section" />
-  </picture>
-</p>
-## Connect
-Website: Abdulbashiru.com · LinkedIn: in/abdul-bashiru-mohammed-8292402b5 · Email: abdulbashirumohammed4@gmail.com
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=Abdul-bashiru&theme=github-dark&website=Abdulbashiru.com&linkedin=in%2Fabdul-bashiru-mohammed-8292402b5&email=abdulbashirumohammed4%40gmail.com&mode=light" />
-    <img src="https://www.gitskins.com/api/section/social?username=Abdul-bashiru&theme=github-dark&website=Abdulbashiru.com&linkedin=in%2Fabdul-bashiru-mohammed-8292402b5&email=abdulbashirumohammed4%40gmail.com" alt="Abdul-bashiru social section" />
-  </picture>
-</p>
 
-<!-- Sections: Header, About Me, Skills, GitHub Stats, Projects, Connect -->
-Content
-Style
-Agent
+Hi, I'm **Abdul Bashiru Mohammed** 👋
 
-AI generation is a Pro feature.
-Free plans use the template generator. Upgrade for AI-written, refined READMEs.
-Career Agent
-Career mode
+I'm a Digital & IT student based in the UK with a strong interest in **software development, problem solving, and technology**.
 
-Agent refinement
+I enjoy building practical websites and applications while learning how software, hardware, networking, and cloud technologies work together.
 
+## 💫 About Me
 
-Full-Stack Engineer
-Use AI Enhancement
+My journey into tech started with a curiosity about how computers work. That curiosity developed into hands-on experience with **PC building, hardware troubleshooting, networking, web development, cloud technologies, and virtualization**.
 
-AI profile scan
-Reads public GitHub profile data, pinned projects, languages, stars, and repo descriptions before writing.
+I've built personal projects using **HTML, CSS, JavaScript, Python, and Flask**, giving me practical experience with programming, databases, APIs, and building web applications.
 
-Scan evidence
-Profile source
-Abdul-bashiru public GitHub profile
-Narrative target
-Get Hired
-Role inference
-Full-Stack Engineer
-Project proof
-Pinned repos, stars, languages, descriptions
-Visual system
-GitHub with 6 visual cues
-This draft is built for @Abdul-bashiru, so it cannot be published to your profile.
-Use @yihobiv382
-README Sections
-1
-Header
-1 visual asset
-↑
-↓
-−
-2
-About Me
-1 visual asset
-↑
-↓
-−
-3
-Skills
-1 visual asset
-↑
-↓
-−
-4
-GitHub Stats
-1 visual asset
-↑
-↓
-−
-5
-Projects
-1 visual asset
-↑
-↓
-−
-6
-Connect
-1 visual asset
-↑
-↓
-−
-+
-Streak
-Contribution streak widget
-↑
-↓
-+
-+
-Highlights
-1 visual asset
-↑
-↓
-+
-+
-Heatmap
-1 visual asset
-↑
-↓
-+
-GitSkins - Beautiful GitHub README Widgets
+I'm particularly interested in developing software that solves real-world problems. I enjoy taking an idea, breaking it down into smaller problems, and turning it into something that actually works.
 
-Feedback
+Outside of coding, I enjoy **building and upgrading PCs, troubleshooting hardware, optimising systems, and exploring emerging technologies**. I like understanding both the software and hardware behind the systems I use.
+
+### 🚀 Currently Focused On
+
+* 🌐 Expanding my web development skills
+* 🐍 Developing my Python and Flask knowledge
+* ☁️ Learning more about cloud computing and virtualization
+* 🔐 Exploring cybersecurity and networking
+* 💻 Building practical software projects
+* 🧑‍💻 Gaining real-world industry experience
+
+## 🛠️ Technical Skills
+
+### Programming & Development
+
+`HTML` `CSS` `JavaScript` `Python` `Flask` `SQL`
+
+### IT & Infrastructure
+
+`Windows` `Linux` `Networking` `Virtualization` `Technical Support` `Hardware Troubleshooting`
+
+### Tools
+
+`Git` `GitHub` `VS Code`
+
+## 🚀 Projects
+
+Some of the projects I've worked on include:
+
+* 🤖 **AI Chatbot**
+  A Python and Flask web application integrating AI functionality.
+
+* 📅 **Digital Booking System**
+  A database-driven booking application built with Flask and SQL.
+
+* 🛒 **GLH Platform**
+  An e-commerce style platform developed using Flask and SQLAlchemy.
+
+* 🎬 **Streaming Web Application**
+  A Netflix-inspired project focused on frontend development, APIs and dynamic content.
+
+I'm continuing to build projects to improve my programming skills and develop a stronger software development portfolio.
+
+## 🌐 Connect With Me
+
+🌐 **Website:** [abdul-bashiru.com](https://abdul-bashiru.com)
+
+💼 **LinkedIn:** [linkedin.com/in/abdul-bashiru-mohammed-8292402b](https://linkedin.com/in/abdul-bashiru-mohammed-8292402b)
+
+📂 **GitHub:** [github.com/abdul-bashiru](https://github.com/abdul-bashiru)
+
+---
+
+Thanks for stopping by! Feel free to explore my repositories and follow my journey as I continue **learning, building, and growing in tech.**
+
+## 📊 GitHub Stats
+
+## 🏆 GitHub Trophies
+
+### ✍️ Random Dev Quote
+
+---
+
+💡 **Currently learning. Always building.**
