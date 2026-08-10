@@ -1,86 +1,146 @@
 # abdul-bashiru
 
-> Learning, building, and growing through technology.
+> Learning velocity and project potential.
 
-**Theme:** GitHub · **Style:** Minimal · **Agent:** Junior Full-Stack Developer
+**Theme:** GitHub · **Style:** Minimal · **Agent:** Full-Stack Engineer
 
 ## Header
 
 Hi, I'm **Abdul Bashiru Mohammed** 👋
 
-I'm a Digital & IT student based in the UK with a strong interest in **software development, problem solving, and technology**.
+I'm a Digital and IT student based in the UK with a strong interest in technology, problem solving, and building practical solutions that make everyday tasks easier.
 
-I enjoy building practical websites and applications while learning how software, hardware, networking, and cloud technologies work together.
+My journey into tech started with a curiosity about how computers work, which quickly grew into hands-on experience building and upgrading PCs, exploring networking, learning web development, and experimenting with cloud and virtualization technologies.
+
+I enjoy creating websites and applications using **HTML, CSS, JavaScript, Python, and Flask**. Along the way, I've worked on personal projects that have helped me develop my programming skills and gain a better understanding of how software is designed, built, and deployed.
+
+Outside of coding, I enjoy building PCs, troubleshooting hardware issues, optimising systems, and learning about emerging technologies. I like understanding not only how software works but also the hardware that powers it.
+
+---
 
 ## 💫 About Me
 
-My journey into tech started with a curiosity about how computers work. That curiosity developed into hands-on experience with **PC building, hardware troubleshooting, networking, web development, cloud technologies, and virtualization**.
+### What I'm currently focused on
 
-I've built personal projects using **HTML, CSS, JavaScript, Python, and Flask**, giving me practical experience with programming, databases, APIs, and building web applications.
-
-I'm particularly interested in developing software that solves real-world problems. I enjoy taking an idea, breaking it down into smaller problems, and turning it into something that actually works.
-
-Outside of coding, I enjoy **building and upgrading PCs, troubleshooting hardware, optimising systems, and exploring emerging technologies**. I like understanding both the software and hardware behind the systems I use.
-
-### 🚀 Currently Focused On
-
-* 🌐 Expanding my web development skills
-* 🐍 Developing my Python and Flask knowledge
+* 🌐 Expanding my skills in web development and Python
 * ☁️ Learning more about cloud computing and virtualization
 * 🔐 Exploring cybersecurity and networking
-* 💻 Building practical software projects
-* 🧑‍💻 Gaining real-world industry experience
+* 💻 Building projects that solve real-world problems
+* 🚀 Gaining industry experience through placements and opportunities
 
-## 🛠️ Technical Skills
+---
+
+## 💻 Tech Stack
 
 ### Programming & Development
 
-`HTML` `CSS` `JavaScript` `Python` `Flask` `SQL`
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,flask" />
+</p>
 
 ### IT & Infrastructure
 
-`Windows` `Linux` `Networking` `Virtualization` `Technical Support` `Hardware Troubleshooting`
+<p>
+  <img src="https://skillicons.dev/icons?i=windows,linux" />
+</p>
+
+**Windows • Linux • Networking Fundamentals • Virtualization • Technical Support • Hardware Troubleshooting**
 
 ### Tools
 
-`Git` `GitHub` `VS Code`
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
 
 ## 🚀 Projects
 
-Some of the projects I've worked on include:
+### 🤖 AI Chatbot
 
-* 🤖 **AI Chatbot**
-  A Python and Flask web application integrating AI functionality.
+A Python and Flask application integrating AI functionality to create an interactive chatbot.
 
-* 📅 **Digital Booking System**
-  A database-driven booking application built with Flask and SQL.
+**Technologies:** Python • Flask • APIs • HTML • CSS • JavaScript
 
-* 🛒 **GLH Platform**
-  An e-commerce style platform developed using Flask and SQLAlchemy.
+### 📅 Digital Booking System
 
-* 🎬 **Streaming Web Application**
-  A Netflix-inspired project focused on frontend development, APIs and dynamic content.
+A database-driven booking application designed to manage bookings and user data.
 
-I'm continuing to build projects to improve my programming skills and develop a stronger software development portfolio.
+**Technologies:** Python • Flask • SQL • SQLAlchemy • Jinja
 
-## 🌐 Connect With Me
+### 🛒 GLH Platform
 
-🌐 **Website:** [abdul-bashiru.com](https://abdul-bashiru.com)
+An e-commerce style web platform built to practise database management, backend development and dynamic web pages.
 
-💼 **LinkedIn:** [linkedin.com/in/abdul-bashiru-mohammed-8292402b](https://linkedin.com/in/abdul-bashiru-mohammed-8292402b)
+**Technologies:** Python • Flask • SQLAlchemy • SQL • Jinja
 
-📂 **GitHub:** [github.com/abdul-bashiru](https://github.com/abdul-bashiru)
+### 🎬 Streaming Web Application
+
+A Netflix-inspired web application focused on frontend development, APIs and dynamic content.
+
+**Technologies:** HTML • CSS • JavaScript • APIs
 
 ---
-
-Thanks for stopping by! Feel free to explore my repositories and follow my journey as I continue **learning, building, and growing in tech.**
 
 ## 📊 GitHub Stats
 
-## 🏆 GitHub Trophies
-
-### ✍️ Random Dev Quote
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abdul-bashiru&show_icons=true&theme=transparent&hide_border=true&count_private=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdul-bashiru&layout=compact&theme=transparent&hide_border=true" height="180"/>
+</p>
 
 ---
 
-💡 **Currently learning. Always building.**
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abdul-bashiru&theme=transparent&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abdul-bashiru&theme=flat&no-frame=true&no-bg=true&margin-w=5" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdul-bashiru&theme=github-compact&hide_border=true" />
+</p>
+
+---
+
+## ✍️ Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://abdul-bashiru.com">
+    <img src="https://img.shields.io/badge/Website-abdul--bashiru.com-black?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/abdul-bashiru-mohammed-8292402b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Abdul%20Bashiru-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/abdul-bashiru">
+    <img src="https://img.shields.io/badge/GitHub-abdul--bashiru-black?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+Thanks for stopping by! Feel free to explore my repositories and follow my journey as I continue learning, building, and growing in tech.
+
+<!--
+💰 You can help me by Donating
+-->
